@@ -15,7 +15,7 @@
 > 供学习用的**重打包离线客户端**放在 **[Releases](https://github.com/lingcat521/lxqw-offline-server/releases)**，
 > 它是从作者合法持有的客户端改出来的测试版（已知问题见 Release 说明），请自行判断是否使用。
 >
-> 许可证：**MIT**（见 [LICENSE](LICENSE)）
+> 许可证：**MIT + NO CLAUDE License（MITNC-1.0）**（见 [LICENSE](LICENSE)）
 
 ## 工作原理
 
@@ -120,10 +120,10 @@ tables/resources_json.json
 
 详见 **[DISCLAIMER.md](DISCLAIMER.md)**（使用范围与禁止用途）。
 
-**MIT** —— 本仓库全部内容（`new/` 协议实现、`tools/` 工具链、数据文件、`protocol_spec.json` / `spec_auto.json` 协议说明、笔记文档）均以 MIT 协议开源，全文见 [LICENSE](LICENSE)。
+**MIT + NO CLAUDE License（MITNC-1.0）** —— 本仓库全部内容（`new/` 协议实现、`tools/` 工具链、数据文件、`protocol_spec.json` / `spec_auto.json` 协议说明、笔记文档）均以 MITNC-1.0 协议开源（SPDX-License-Identifier: LicenseRef-MITNC-1.0），全文见 [LICENSE](LICENSE)。
 
 ## 版权与免责
 
 - 本项目仅供个人学习、研究与交流，使用本项目产生的任何后果由使用者自行承担，请支持正版。
 - 仓库内不含游戏安装包、美术资源、音频与数据表；《旅行青蛙·中国之旅》及其全部内容的著作权归原厂商所有，
-  MIT 协议**仅覆盖本仓库自有代码**，不涉及任何游戏内容。
+  MITNC 协议**仅覆盖本仓库自有代码**，不涉及任何游戏内容。
